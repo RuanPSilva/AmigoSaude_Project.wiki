@@ -1,6 +1,6 @@
 # WebCraft
 
- - ## Integrantes
+ ## Integrantes
 
   * Marco Antônio
   * Matheus Rodrigues
