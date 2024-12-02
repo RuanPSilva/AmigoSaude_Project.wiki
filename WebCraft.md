@@ -16,3 +16,23 @@
 
   - Web: Refere-se à internet ou à web, a rede global que conecta pessoas, serviços e recursos por meio de plataformas digitais.
   - Craft: Pode significar ofício, arte ou habilidade, normalmente associada à criação ou construção com muito cuidado e atenção aos detalhes
+
+
+# MVV
+## Missão
+
+  - Segurança
+  - Inovação  
+  - Superar expectativas com eficiência,
+
+## Visão
+
+ - Reconhecimento em transformação digital e inovação
+
+## Valores
+
+     - Ética
+     - Qualidade
+     - Foco no Cliente
+     - Inovação Contínua
+     - Responsabilidade Social
